@@ -1,0 +1,2 @@
+# Path allowlist for the fake test keys lives in .gitleaks.toml, so it does not
+# depend on commit hashes. This file is kept so existing scan commands still find it.

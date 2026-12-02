@@ -1,0 +1,9 @@
+[Unit]
+Description=Daily log prune for the GB train tracker
+
+[Timer]
+OnCalendar=*-*-* 04:15 Europe/London
+Persistent=true
+
+[Install]
+WantedBy=timers.target

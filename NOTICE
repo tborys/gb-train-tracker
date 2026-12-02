@@ -1,0 +1,37 @@
+gb-train-tracker
+================
+
+Unofficial personal project, not affiliated with Network Rail or National Rail.
+Non-commercial; no logos of Network Rail, National Rail or any train operator
+are used anywhere in this project.
+
+Data sources and attribution
+----------------------------
+
+Network Rail open data (TD, TRUST train movements, VSTP, SCHEDULE, CORPUS,
+SMART, BPLAN)
+  Contains information of Network Rail Infrastructure Limited licensed under
+  the Open Government Licence v3.0.
+  (Network Rail's Data Feeds Licence makes the feeds available under the OGL;
+  neither the licence page nor the publicdatafeeds account shows a specific
+  statement, so the OGL form is used. Checked 15 Nov 2026.)
+
+NaPTAN (Department for Transport)
+  Contains public sector information licensed under the Open Government
+  Licence v3.0.
+
+OpenStreetMap (basemap via OpenFreeMap, rail line geometry)
+  © OpenStreetMap contributors. Data available under the Open Database
+  Licence (ODbL). Basemap tiles: OpenFreeMap, OpenMapTiles.
+
+National Rail Enquiries (Darwin Push Port, Darwin reference data)
+  Expected times, platforms, cancellations and delay reasons from National
+  Rail Enquiries, under the Rail Delivery Group's open data licence
+  (non-commercial). Credited in plain text in the app's "About data" sheet,
+  its footer and share pages; no National Rail logo is used.
+
+Software
+--------
+
+MapLibre GL JS (BSD-3-Clause), Next.js (MIT), React (MIT), and the other npm
+dependencies listed in package-lock.json under their own licences.

@@ -1,0 +1,26 @@
+# Live disconnects and reconnects, Tue 17 Nov 2026 (from logs/worker-2026-11-15.jsonl)
+{"t":"2026-11-15T21:59:27.272Z","level":"info","msg":"stomp connecting","c":"stomp","host":"publicdatafeeds.networkrail.co.uk","port":61618,"tls":false,"attempt":0}
+{"t":"2026-11-15T21:59:27.650Z","level":"info","msg":"stomp connected","c":"stomp","server":"ActiveMQ-Artemis/2.44.0 ActiveMQ Artemis Messaging Engine","version":"1.2","reconnects":0}
+{"t":"2026-11-15T21:59:27.671Z","level":"info","msg":"stomp subscribed","c":"stomp","topics":["TRAIN_MVT_ALL_TOC","TD_ALL_SIG_AREA","VSTP_ALL"]}
+{"t":"2026-11-17T08:51:31.548Z","level":"error","msg":"stomp error frame","c":"stomp","message":"AMQ229014: Did not receive data from <home-ip> within the 30000ms connection TTL. The connection will now be closed.","body":""}
+{"t":"2026-11-17T08:51:31.728Z","level":"warn","msg":"stomp disconnected, reconnecting","c":"stomp","delayMs":821,"attempt":1}
+{"t":"2026-11-17T08:51:32.577Z","level":"info","msg":"stomp connecting","c":"stomp","host":"publicdatafeeds.networkrail.co.uk","port":61618,"tls":false,"attempt":1}
+{"t":"2026-11-17T08:51:32.724Z","level":"info","msg":"stomp connected","c":"stomp","server":"ActiveMQ-Artemis/2.44.0 ActiveMQ Artemis Messaging Engine","version":"1.2","reconnects":1}
+{"t":"2026-11-17T08:51:32.725Z","level":"info","msg":"stomp subscribed","c":"stomp","topics":["TRAIN_MVT_ALL_TOC","TD_ALL_SIG_AREA","VSTP_ALL"]}
+{"t":"2026-11-17T09:01:58.793Z","level":"warn","msg":"stomp socket error","c":"stomp","err":{"name":"Error","message":"write EPIPE","stack":"…","code":"EPIPE"}}
+{"t":"2026-11-17T09:02:05.081Z","level":"warn","msg":"stomp disconnected, reconnecting","c":"stomp","delayMs":797,"attempt":1}
+{"t":"2026-11-17T09:02:08.530Z","level":"info","msg":"stomp connecting","c":"stomp","host":"publicdatafeeds.networkrail.co.uk","port":61618,"tls":false,"attempt":1}
+{"t":"2026-11-17T09:02:09.251Z","level":"info","msg":"stomp connected","c":"stomp","server":"ActiveMQ-Artemis/2.44.0 ActiveMQ Artemis Messaging Engine","version":"1.2","reconnects":2}
+{"t":"2026-11-17T09:02:09.292Z","level":"info","msg":"stomp subscribed","c":"stomp","topics":["TRAIN_MVT_ALL_TOC","TD_ALL_SIG_AREA","VSTP_ALL"]}
+
+# feed counts around the reconnects
+{"t":"2026-11-16T08:50:00.627Z","level":"info","msg":"feed counts per minute","minute":"2026-11-16T08:49Z","counts":{"TRAIN_MVT_ALL_TOC":32,"TD_ALL_SIG_AREA":245,"VSTP_ALL":0}}
+{"t":"2026-11-16T08:51:00.741Z","level":"info","msg":"feed counts per minute","minute":"2026-11-16T08:50Z","counts":{"TRAIN_MVT_ALL_TOC":31,"TD_ALL_SIG_AREA":247,"VSTP_ALL":1}}
+{"t":"2026-11-16T08:52:00.314Z","level":"info","msg":"feed counts per minute","minute":"2026-11-16T08:51Z","counts":{"TRAIN_MVT_ALL_TOC":30,"TD_ALL_SIG_AREA":242,"VSTP_ALL":0}}
+{"t":"2026-11-16T09:01:00.135Z","level":"info","msg":"feed counts per minute","minute":"2026-11-16T09:00Z","counts":{"TRAIN_MVT_ALL_TOC":31,"TD_ALL_SIG_AREA":242,"VSTP_ALL":0}}
+{"t":"2026-11-16T09:02:00.335Z","level":"info","msg":"feed counts per minute","minute":"2026-11-16T09:01Z","counts":{"TRAIN_MVT_ALL_TOC":27,"TD_ALL_SIG_AREA":242,"VSTP_ALL":0}}
+{"t":"2026-11-16T09:03:00.660Z","level":"info","msg":"feed counts per minute","minute":"2026-11-16T09:02Z","counts":{"TRAIN_MVT_ALL_TOC":30,"TD_ALL_SIG_AREA":248,"VSTP_ALL":0}}
+{"t":"2026-11-17T08:51:31.800Z","level":"info","msg":"feed counts per minute","minute":"2026-11-17T08:49Z","counts":{"TRAIN_MVT_ALL_TOC":26,"TD_ALL_SIG_AREA":214,"VSTP_ALL":0}}
+{"t":"2026-11-17T09:01:57.409Z","level":"info","msg":"feed counts per minute","minute":"2026-11-17T08:51Z","counts":{"TRAIN_MVT_ALL_TOC":53,"TD_ALL_SIG_AREA":73,"VSTP_ALL":0}}
+{"t":"2026-11-17T09:02:05.158Z","level":"info","msg":"feed counts per minute","minute":"2026-11-17T09:01Z","counts":{"TRAIN_MVT_ALL_TOC":0,"TD_ALL_SIG_AREA":0,"VSTP_ALL":0}}
+{"t":"2026-11-17T09:03:00.993Z","level":"info","msg":"feed counts per minute","minute":"2026-11-17T09:02Z","counts":{"TRAIN_MVT_ALL_TOC":177,"TD_ALL_SIG_AREA":1455,"VSTP_ALL":1}}

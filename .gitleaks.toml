@@ -1,0 +1,7 @@
+# Fake keys in tests: a made-up sb_secret_ value that the log redaction test must hide,
+# and a made-up share token. Neither was ever a real credential.
+[allowlist]
+paths = [
+  '''apps/web/lib/share-client\.test\.ts$''',
+  '''apps/worker/src/config/config\.test\.ts$''',
+]

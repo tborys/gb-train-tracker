@@ -1,0 +1,3 @@
+AtcoCode,TiplocCode,CrsCode,StationName,StationNameLang,GridType,Easting,Northing,CreationDateTime,ModificationDateTime,RevisionNumber,Modification
+9100WATRLMN,WATRLMN,WAT,London Waterloo Rail Station,,U,531130,179890,2003-11-04T00:00:00,2011-09-30T09:15:12,1,rev
+9100WOKING,WOKING,WOK,Woking Rail Station,,U,500890,158780,2003-11-04T00:00:00,2011-09-30T09:15:12,1,rev

@@ -1,0 +1,30 @@
+{
+  "title": "How gb-train-tracker works",
+  "legend": ["plain", "auto", "active", "report"],
+  "legendLabels": { "plain": "Open data feed", "auto": "Runs 24/7", "active": "Free cloud tier", "report": "What people see" },
+  "groups": [
+    { "id": "feeds", "title": "Rail data", "col": 0, "nodes": [
+      { "id": "nr", "text": "Network Rail\nSTOMP: TD, TRUST, VSTP", "kind": "plain", "row": 0 },
+      { "id": "darwin", "text": "Darwin Push Port\nKafka, forecasts", "kind": "plain", "row": 1 } ] },
+    { "id": "mac", "title": "Worker", "col": 1, "nodes": [
+      { "id": "worker", "text": "Node worker\nmatches and positions", "kind": "auto", "row": 0 },
+      { "id": "sqlite", "text": "SQLite\nlocal state", "kind": "auto", "row": 1 } ] },
+    { "id": "supa", "title": "Supabase", "col": 2, "nodes": [
+      { "id": "pg", "text": "Postgres\nread RPCs, shares", "kind": "active", "row": 0 },
+      { "id": "rt", "text": "Realtime\nbroadcast", "kind": "active", "row": 1 } ] },
+    { "id": "vercel", "title": "Vercel", "col": 3, "nodes": [
+      { "id": "web", "text": "Next.js app\nCDN cached API", "kind": "active", "row": 0 } ] },
+    { "id": "people", "title": "Phone or laptop", "col": 4, "nodes": [
+      { "id": "map", "text": "Map, train card\nshare link", "kind": "report", "row": 0 } ] }
+  ],
+  "edges": [
+    { "from": "nr", "to": "worker", "label": "movements", "fromSide": "right", "toSide": "left" },
+    { "from": "darwin", "to": "worker", "label": "expected times", "fromSide": "right", "toSide": "left" },
+    { "from": "worker", "to": "sqlite", "label": "state" },
+    { "from": "worker", "to": "pg", "label": "every 5 s", "fromSide": "right", "toSide": "left" },
+    { "from": "worker", "to": "rt", "label": "positions", "fromSide": "right", "toSide": "left" },
+    { "from": "pg", "to": "web", "label": "RPCs", "fromSide": "right", "toSide": "left" },
+    { "from": "web", "to": "map", "label": "HTTPS", "fromSide": "right", "toSide": "left" },
+    { "from": "rt", "to": "map", "label": "live moves (WebSocket)", "fromSide": "bottom", "toSide": "bottom" }
+  ]
+}

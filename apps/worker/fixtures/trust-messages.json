@@ -1,0 +1,26 @@
+[
+  {"header": {"msg_type": "0001", "source_dev_id": "", "user_id": "", "original_data_source": "TSIA", "msg_queue_timestamp": "1794814200000", "source_system_id": "TRUST"},
+   "body": {"schedule_source": "C", "train_file_address": null, "schedule_end_date": "2027-05-15", "train_id": "872D10MV16", "tp_origin_timestamp": "2026-11-16", "creation_timestamp": "1794814200000", "tp_origin_stanox": "", "origin_dep_timestamp": "1794816000000", "train_service_code": "24671004", "toc_id": "84", "d1266_record_number": "00000", "train_call_type": "AUTOMATIC", "train_uid": "C10001", "train_call_mode": "NORMAL", "schedule_type": "O", "sched_origin_stanox": "87701", "schedule_wtt_id": "2D10M", "schedule_start_date": "2026-05-17"}},
+  {"header": {"msg_type": "0002", "msg_queue_timestamp": "1794816300000", "source_system_id": "TRUST"},
+   "body": {"train_file_address": null, "train_service_code": "24671004", "orig_loc_stanox": "", "toc_id": "84", "dep_timestamp": "1794816000000", "division_code": "84", "loc_stanox": "87219", "canx_timestamp": "1794816300000", "canx_reason_code": "YI", "train_id": "872D12MV16", "orig_loc_timestamp": "", "canx_type": "EN ROUTE"}},
+  {"header": {"msg_type": "0003", "msg_queue_timestamp": "1794816090000", "source_system_id": "TRUST", "original_data_source": "SMART"},
+   "body": {"event_type": "DEPARTURE", "gbtt_timestamp": "1794816000000", "original_loc_stanox": "", "planned_timestamp": "1794816000000", "timetable_variation": "1", "original_loc_timestamp": "", "current_train_id": "", "delay_monitoring_point": "true", "next_report_run_time": "3", "reporting_stanox": "87701", "actual_timestamp": "1794816060000", "correction_ind": "false", "event_source": "AUTOMATIC", "train_file_address": null, "platform": " 5", "division_code": "84", "train_terminated": "false", "train_id": "872D10MV16", "offroute_ind": "false", "variation_status": "LATE", "train_service_code": "24671004", "toc_id": "84", "loc_stanox": "87701", "auto_expected": "true", "direction_ind": "DOWN", "route": "1", "planned_event_type": "DEPARTURE", "next_report_stanox": "87708", "line_ind": "F"}},
+  {"header": {"msg_type": "0004", "msg_queue_timestamp": "1794816100000", "source_system_id": "TRUST"}, "body": {"train_id": "870000MV16"}},
+  {"header": {"msg_type": "0005", "msg_queue_timestamp": "1794816400000", "source_system_id": "TRUST"},
+   "body": {"current_train_id": "", "original_loc_timestamp": "", "train_file_address": null, "train_service_code": "24671004", "toc_id": "84", "dep_timestamp": "1794816000000", "division_code": "84", "loc_stanox": "87219", "train_id": "872D12MV16", "original_loc_stanox": "", "reinstatement_timestamp": "1794816400000"}},
+  {"header": {"msg_type": "0006", "msg_queue_timestamp": "1794816500000", "source_system_id": "TRUST"},
+   "body": {"reason_code": "YI", "current_train_id": "", "original_loc_timestamp": "", "train_file_address": null, "train_service_code": "24671004", "toc_id": "84", "dep_timestamp": "1794816000000", "coo_timestamp": "1794816500000", "division_code": "84", "loc_stanox": "87708", "train_id": "872D14MV16", "original_loc_stanox": ""}},
+  {"header": {"msg_type": "0007", "msg_queue_timestamp": "1794816600000", "source_system_id": "TRUST"},
+   "body": {"current_train_id": "", "train_file_address": null, "train_service_code": "24671004", "revised_train_id": "872D90MV16", "train_id": "872D14MV16", "event_timestamp": "1794816600000"}},
+  {"header": {"msg_type": "0008", "msg_queue_timestamp": "1794816700000", "source_system_id": "TRUST"},
+   "body": {"original_loc_timestamp": "", "current_train_id": "", "train_file_address": null, "train_service_code": "24671004", "dep_timestamp": "1794816000000", "loc_stanox": "87717", "train_id": "872D10MV16", "original_loc_stanox": "87708", "event_timestamp": "1794816700000"}},
+
+  {"header": {"msg_type": "0001", "msg_queue_timestamp": "1794814200000"}, "body": {"train_id": "872D10MV16", "train_uid": "C10001", "schedule_start_date": "16/11/2026", "sched_origin_stanox": "87701", "origin_dep_timestamp": "1794816000000"}},
+  {"header": {"msg_type": "0002", "msg_queue_timestamp": "1794816300000"}, "body": {"train_id": "872D12MV16", "loc_stanox": "87219"}},
+  {"header": {"msg_type": "0003", "msg_queue_timestamp": "1794816090000"}, "body": {"train_id": "872D10MV16", "event_type": "WOBBLE", "loc_stanox": "87701", "actual_timestamp": "1794816060000"}},
+  {"header": {"msg_type": "0005", "msg_queue_timestamp": "1794816400000"}, "body": {"train_id": "SHORT", "loc_stanox": "87219", "reinstatement_timestamp": "1794816400000"}},
+  {"header": {"msg_type": "0006", "msg_queue_timestamp": "1794816500000"}, "body": {"train_id": "872D14MV16", "loc_stanox": "ABC", "coo_timestamp": "1794816500000"}},
+  {"header": {"msg_type": "0007", "msg_queue_timestamp": "1794816600000"}, "body": {"train_id": "872D14MV16"}},
+  {"header": {"msg_type": "0008", "msg_queue_timestamp": "1794816700000"}, "body": {"train_id": "872D10MV16"}},
+  "not even an object"
+]

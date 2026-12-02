@@ -1,0 +1,7 @@
+{"type":"FeatureCollection","features":[
+ {"type":"Feature","properties":{"railway":"rail","usage":"main","name":"Main line"},"geometry":{"type":"LineString","coordinates":[[-0.5570,51.3185],[-0.5700,51.3150],[-0.5830,51.3115],[-0.5960,51.3065],[-0.6100,51.3060],[-0.6230,51.3050],[-0.6356,51.3038]]}},
+ {"type":"Feature","properties":{"railway":"rail","usage":"main"},"geometry":{"type":"LineString","coordinates":[[-0.6356,51.3038],[-0.6900,51.3000],[-0.7556,51.2965]]}},
+ {"type":"Feature","properties":{"railway":"rail","service":"siding"},"geometry":{"type":"LineString","coordinates":[[-0.5570,51.3185],[-0.6356,51.3038]]}},
+ {"type":"Feature","properties":{"railway":"disused"},"geometry":{"type":"LineString","coordinates":[[-0.5570,51.3185],[-0.7556,51.2965]]}},
+ {"type":"Feature","properties":{"railway":"rail","usage":"industrial"},"geometry":{"type":"LineString","coordinates":[[-0.5570,51.3185],[-0.5,51.3]]}}
+]}

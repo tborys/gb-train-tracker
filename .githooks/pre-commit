@@ -1,0 +1,11 @@
+#!/bin/sh
+# Blocks commits that would add secrets or a .env file. Install with: npm run hooks:install
+set -e
+for f in $(git diff --cached --name-only --diff-filter=A); do
+  case "$(basename "$f")" in
+    .env.example) ;;
+    .env|.env.*) echo "pre-commit: refusing to commit env file $f" >&2; exit 1 ;;
+  esac
+done
+npm run -s check:secrets
+npm run -s check:personal

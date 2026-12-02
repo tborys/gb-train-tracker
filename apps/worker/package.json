@@ -1,0 +1,16 @@
+{
+  "name": "@gbtt/worker",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@gbtt/shared": "*",
+    "@supabase/supabase-js": "^2.119.0",
+    "kafkajs": "^2.2.4",
+    "postgres": "^3.4.9",
+    "zod": "^4.6.7"
+  }
+}

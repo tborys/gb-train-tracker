@@ -1,0 +1,8 @@
+ATCOCode,NaptanCode,CommonName,ShortCommonName,Landmark,Street,Indicator,Bearing,NptgLocalityCode,LocalityName,Easting,Northing,Longitude,Latitude,StopType,BusStopType,Status
+9100WATRLMN,,London Waterloo Rail Station,,,,,,E0034964,Waterloo,531130,179890,-0.11318,51.50311,RLY,,active
+9100CLPHMJM,,Clapham Junction Rail Station,,,,,,E0034511,Clapham,527470,175590,-0.17031,51.46418,RLY,,active
+9100WOKING,,Woking Rail Station,,,,,,E0053938,Woking,500890,158780,-0.55700,51.31850,RLY,,active
+9100WDON,,"Wimbledon Rail Station",,,,,,E0034933,Wimbledon,525070,170630,-0.20640,51.42140,RLY,,active
+9100GLDFD,,Guildford Rail Station,,,,,,E0053800,Guildford,499100,149600,-0.58050,51.23700,RLY,,active
+490000000ZZ,,Some Bus Stop,,,,,,E0034964,Waterloo,531100,179800,-0.11300,51.50300,BCT,MKD,active
+9100ZEROCO,,Broken Coordinates Rail Station,,,,,,E0000000,Nowhere,0,0,0,0,RLY,,active

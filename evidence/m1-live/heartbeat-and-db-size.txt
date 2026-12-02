@@ -1,0 +1,14 @@
+# heartbeat samples (worker_heartbeat.last_seen, UTC)
+# NOTE: these samples were taken 08:53-08:56 UTC on 17 Nov, during the 10-minute event-loop stall (spike report §6.2), so last_seen does not advance. In normal running the heartbeat advances every 60 s (see the stats lines in stats-hourly.txt and engine.test.ts "heartbeat row and write intervals").
+2026-11-17T08:53:33.164Z last_seen 2026-11-17T08:51:32.416Z
+2026-11-17T08:54:21.076Z last_seen 2026-11-17T08:51:32.416Z
+2026-11-17T08:55:08.179Z last_seen 2026-11-17T08:51:32.416Z
+2026-11-17T08:56:13.387Z last_seen 2026-11-17T08:51:32.416Z
+
+$ ls -l data/
+total 1411760
+-rw-r--r--@ 1 <user>  staff  698843136 Nov 17 08:51 gbtt.sqlite
+-rw-r--r--@ 1 <user>  staff      32768 Nov 17 08:57 gbtt.sqlite-shm
+-rw-r--r--@ 1 <user>  staff   13653712 Nov 17 08:57 gbtt.sqlite-wal
+drwxr-xr-x@ 6 <user>  staff        192 Nov 15 22:31 raw
+after the fixes, two reads 65 s apart: 2026-11-17T09:18:32.263Z 2026-11-17T09:19:32.262Z 59.999s

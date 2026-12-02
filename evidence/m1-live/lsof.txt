@@ -1,0 +1,7 @@
+# 2026-11-17T08:51:56Z worker pid 5242
+$ lsof -nP -iTCP -sTCP:LISTEN -a -p <pid>
+(no output = no listening ports)
+
+$ lsof -nP -i -a -p <pid>
+COMMAND  PID          USER   FD   TYPE             DEVICE SIZE/OFF NODE NAME
+node    5242 <user>   18u  IPv4 0xeb611bdf3ab11aee      0t0  TCP <local-ip>:57815->18.135.122.120:61618 (ESTABLISHED)

@@ -1,0 +1,16 @@
+[
+  [
+    {"CA_MSG": {"time": "1794816000000", "area_id": "WK", "msg_type": "CA", "from": "0461", "to": "0463", "descr": "2D10"}},
+    {"CB_MSG": {"time": "1794816005000", "area_id": "WK", "msg_type": "CB", "from": "0470", "descr": "2D08"}},
+    {"CC_MSG": {"time": "1794816010000", "area_id": "WK", "msg_type": "CC", "to": "0102", "descr": "1B12"}},
+    {"CT_MSG": {"time": "1794816015000", "area_id": "WK", "msg_type": "CT", "report_time": "0800"}},
+    {"SF_MSG": {"time": "1794816016000", "area_id": "WK", "msg_type": "SF", "address": "0A", "data": "1F"}},
+    {"SG_MSG": {"time": "1794816016000", "area_id": "WK", "msg_type": "SG", "address": "0A", "data": "1F2E3D4C"}}
+  ],
+  [
+    {"CA_MSG": {"time": "1794816020000", "area_id": "WK", "msg_type": "CA", "from": "0461", "descr": "2D10"}},
+    {"CB_MSG": {"time": "not-a-time", "area_id": "WK", "msg_type": "CB", "from": "0470", "descr": "2D08"}},
+    {"CC_MSG": {"time": "1794816030000", "area_id": "WK", "msg_type": "CC", "to": "01", "descr": "1B12"}},
+    {"CT_MSG": {"time": "1794816040000", "area_id": "WAYTOOLONG", "msg_type": "CT", "report_time": "0800"}}
+  ]
+]

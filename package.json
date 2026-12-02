@@ -1,0 +1,50 @@
+{
+  "name": "gb-train-tracker",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=26"
+  },
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "test": "node --test --test-timeout=30000 --test-reporter=spec \"packages/*/src/**/*.test.ts\" \"apps/worker/src/**/*.test.ts\" \"apps/web/lib/**/*.test.ts\" \"apps/web/components/**/*.test.ts\" \"scripts/**/*.test.ts\" \"tests/**/*.test.ts\"",
+    "typecheck": "tsc -p tsconfig.json && tsc -p e2e/tsconfig.json && npm run typecheck --workspaces --if-present",
+    "lint": "eslint --max-warnings=0 .",
+    "build": "npm run build --workspace @gbtt/web",
+    "check": "npm run check:personal && npm run typecheck && npm run lint && npm test && npm run build",
+    "check:secrets": "node --env-file-if-exists=.env scripts/check-secrets.ts",
+    "check:personal": "node scripts/check-personal.ts",
+    "hooks:install": "git config core.hooksPath .githooks",
+    "demo": "DATA_MODE=mock NEXT_TELEMETRY_DISABLED=1 npm run dev --workspace @gbtt/web",
+    "web": "DATA_MODE=sqlite GBTT_DB_PATH=data/gbtt.sqlite NEXT_TELEMETRY_DISABLED=1 npm run dev --workspace @gbtt/web",
+    "web:demo-db": "DATA_MODE=sqlite GBTT_DB_PATH=data/demo.sqlite NEXT_TELEMETRY_DISABLED=1 npm run dev --workspace @gbtt/web",
+    "worker": "node --env-file-if-exists=.env apps/worker/src/main.ts",
+    "smoke": "node --env-file-if-exists=.env apps/worker/src/main.ts --smoke",
+    "service": "sh scripts/worker-service.sh",
+    "refdata": "node --env-file-if-exists=.env apps/worker/src/cli/refdata.ts",
+    "schedule:update": "node --env-file-if-exists=.env apps/worker/src/cli/schedule-update.ts",
+    "schedule:planned-stock": "node --env-file-if-exists=.env apps/worker/src/cli/planned-stock.ts",
+    "demo:fixtures": "DATA_MODE=mock GBTT_DB_PATH=data/demo.sqlite node apps/worker/src/main.ts",
+    "darwin:reasons": "node --env-file-if-exists=.env apps/worker/src/cli/darwin-reasons.ts",
+    "geometry": "node apps/worker/src/cli/geometry.ts",
+    "track-paths": "node scripts/track-paths.ts",
+    "e2e": "playwright test",
+    "e2e:stop": "npx supabase stop"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.0",
+    "@eslint/js": "^10.0.1",
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.6",
+    "eslint": "^10.15.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "globals": "^17.14.0",
+    "postgres": "^3.4.9",
+    "supabase": "^3.2.0",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.72.2"
+  }
+}

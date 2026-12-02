@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1934 472" width="1934" height="472" style="width:100%;max-width:1934px;height:auto" role="img" aria-label="How gb-train-tracker works" font-family='-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif'>
+<defs><marker id="cd-arrow-17b3ze0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8a8a"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="967" y="34" text-anchor="middle" font-size="15" font-weight="600" fill="#1d2330">How gb-train-tracker works</text>
+<rect x="20" y="54" width="572.06" height="54" rx="10" fill="#f7f7f7" stroke="#d6d6d6" stroke-width="1.2"/>
+<rect x="34" y="66" width="121.21" height="30" rx="8" fill="#ffffff" stroke="#c9ccd1" stroke-width="1.2"/>
+<text x="94.6" y="81" text-anchor="middle" dominant-baseline="central" font-size="13" fill="#222">Open data feed</text>
+<rect x="165.21" y="66" width="148.99" height="30" rx="8" fill="#d7e9fc" stroke="#a9cdf3" stroke-width="1.2"/>
+<text x="239.7" y="81" text-anchor="middle" dominant-baseline="central" font-size="13" fill="#222">Runs 24/7</text>
+<rect x="324.2" y="66" width="114.41" height="30" rx="8" fill="#cfeae5" stroke="#a9d6cd" stroke-width="1.2"/>
+<text x="381.4" y="81" text-anchor="middle" dominant-baseline="central" font-size="13" fill="#222">Free cloud tier</text>
+<rect x="448.6" y="66" width="129.45" height="30" rx="8" fill="#e9defb" stroke="#cbb8f0" stroke-width="1.2"/>
+<text x="513.33" y="81" text-anchor="middle" dominant-baseline="central" font-size="13" fill="#222">What people see</text>
+<rect x="20" y="130" width="253.03" height="260" rx="8" fill="#f7f7f7" stroke="#d6d6d6" stroke-width="1.2"/>
+<line x1="20" y1="164" x2="273.03" y2="164" stroke="#d6d6d6"/>
+<text x="146.51" y="152" text-anchor="middle" font-size="13" font-weight="500" fill="#222">Rail data</text>
+<rect x="479.96" y="130" width="218.51" height="260" rx="8" fill="#f7f7f7" stroke="#d6d6d6" stroke-width="1.2"/>
+<line x1="479.96" y1="164" x2="698.47" y2="164" stroke="#d6d6d6"/>
+<text x="589.21" y="152" text-anchor="middle" font-size="13" font-weight="500" fill="#222">Worker</text>
+<rect x="905.4" y="130" width="198.2" height="260" rx="8" fill="#f7f7f7" stroke="#d6d6d6" stroke-width="1.2"/>
+<line x1="905.4" y1="164" x2="1103.6" y2="164" stroke="#d6d6d6"/>
+<text x="1004.5" y="152" text-anchor="middle" font-size="13" font-weight="500" fill="#222">Supabase</text>
+<rect x="1310.53" y="130" width="198" height="142" rx="8" fill="#f7f7f7" stroke="#d6d6d6" stroke-width="1.2"/>
+<line x1="1310.53" y1="164" x2="1508.53" y2="164" stroke="#d6d6d6"/>
+<text x="1409.53" y="152" text-anchor="middle" font-size="13" font-weight="500" fill="#222">Vercel</text>
+<rect x="1715.46" y="130" width="198" height="142" rx="8" fill="#f7f7f7" stroke="#d6d6d6" stroke-width="1.2"/>
+<line x1="1715.46" y1="164" x2="1913.46" y2="164" stroke="#d6d6d6"/>
+<text x="1814.46" y="152" text-anchor="middle" font-size="13" font-weight="500" fill="#222">Phone or laptop</text>
+<path d="M249.03,219 C356.24,219 396.75,206 503.96,206" fill="none" stroke="#8a8a8a" stroke-width="1.3" marker-end="url(#cd-arrow-17b3ze0)"/>
+<path d="M221.51,337 C348.07,337 377.4,232 503.96,232" fill="none" stroke="#8a8a8a" stroke-width="1.3" marker-end="url(#cd-arrow-17b3ze0)"/>
+<path d="M589.21,246 C589.21,274 589.21,282 589.21,310" fill="none" stroke="#8a8a8a" stroke-width="1.3" marker-end="url(#cd-arrow-17b3ze0)"/>
+<path d="M674.47,206 C781.68,206 822.19,219 929.4,219" fill="none" stroke="#8a8a8a" stroke-width="1.3" marker-end="url(#cd-arrow-17b3ze0)"/>
+<path d="M674.47,232 C790.3,232 813.66,337 929.5,337" fill="none" stroke="#8a8a8a" stroke-width="1.3" marker-end="url(#cd-arrow-17b3ze0)"/>
+<path d="M1079.6,219 C1186.67,219 1227.46,219 1334.53,219" fill="none" stroke="#8a8a8a" stroke-width="1.3" marker-end="url(#cd-arrow-17b3ze0)"/>
+<path d="M1484.53,219 C1591.6,219 1632.39,219 1739.46,219" fill="none" stroke="#8a8a8a" stroke-width="1.3" marker-end="url(#cd-arrow-17b3ze0)"/>
+<path d="M1004.5,364 C1004.5,474.33 1814.46,474.33 1814.46,246" fill="none" stroke="#8a8a8a" stroke-width="1.3" marker-end="url(#cd-arrow-17b3ze0)"/>
+<rect x="44" y="192" width="205.03" height="54" rx="8" fill="#ffffff" stroke="#c9ccd1" stroke-width="1.2"/>
+<text x="146.51" y="211" text-anchor="middle" dominant-baseline="central" font-size="13" fill="#222">Network Rail</text>
+<text x="146.51" y="227" text-anchor="middle" dominant-baseline="central" font-size="13" fill="#222">STOMP: TD, TRUST, VSTP</text>
+<rect x="71.51" y="310" width="150" height="54" rx="8" fill="#ffffff" stroke="#c9ccd1" stroke-width="1.2"/>
+<text x="146.51" y="329" text-anchor="middle" dominant-baseline="central" font-size="13" fill="#222">Darwin Push Port</text>
+<text x="146.51" y="345" text-anchor="middle" dominant-baseline="central" font-size="13" fill="#222">Kafka, forecasts</text>
+<rect x="503.96" y="192" width="170.51" height="54" rx="8" fill="#d7e9fc" stroke="#a9cdf3" stroke-width="1.2"/>
+<text x="589.21" y="211" text-anchor="middle" dominant-baseline="central" font-size="13" fill="#222">Node worker</text>
+<text x="589.21" y="227" text-anchor="middle" dominant-baseline="central" font-size="13" fill="#222">matches and positions</text>
+<rect x="514.21" y="310" width="150" height="54" rx="8" fill="#d7e9fc" stroke="#a9cdf3" stroke-width="1.2"/>
+<text x="589.21" y="329" text-anchor="middle" dominant-baseline="central" font-size="13" fill="#222">SQLite</text>
+<text x="589.21" y="345" text-anchor="middle" dominant-baseline="central" font-size="13" fill="#222">local state</text>
+<rect x="929.4" y="192" width="150.2" height="54" rx="8" fill="#cfeae5" stroke="#a9d6cd" stroke-width="1.2"/>
+<text x="1004.5" y="211" text-anchor="middle" dominant-baseline="central" font-size="13" fill="#222">Postgres</text>
+<text x="1004.5" y="227" text-anchor="middle" dominant-baseline="central" font-size="13" fill="#222">read RPCs, shares</text>
+<rect x="929.5" y="310" width="150" height="54" rx="8" fill="#cfeae5" stroke="#a9d6cd" stroke-width="1.2"/>
+<text x="1004.5" y="329" text-anchor="middle" dominant-baseline="central" font-size="13" fill="#222">Realtime</text>
+<text x="1004.5" y="345" text-anchor="middle" dominant-baseline="central" font-size="13" fill="#222">broadcast</text>
+<rect x="1334.53" y="192" width="150" height="54" rx="8" fill="#cfeae5" stroke="#a9d6cd" stroke-width="1.2"/>
+<text x="1409.53" y="211" text-anchor="middle" dominant-baseline="central" font-size="13" fill="#222">Next.js app</text>
+<text x="1409.53" y="227" text-anchor="middle" dominant-baseline="central" font-size="13" fill="#222">CDN cached API</text>
+<rect x="1739.46" y="192" width="150" height="54" rx="8" fill="#e9defb" stroke="#cbb8f0" stroke-width="1.2"/>
+<text x="1814.46" y="211" text-anchor="middle" dominant-baseline="central" font-size="13" fill="#222">Map, train card</text>
+<text x="1814.46" y="227" text-anchor="middle" dominant-baseline="central" font-size="13" fill="#222">share link</text>
+<text x="376.49" y="212.5" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#555" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">movements</text>
+<text x="362.73" y="284.5" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#555" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">expected times</text>
+<text x="589.21" y="278" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#555" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">state</text>
+<text x="801.93" y="212.5" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#555" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">every 5 s</text>
+<text x="801.98" y="284.5" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#555" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">positions</text>
+<text x="1207.06" y="219" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#555" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">RPCs</text>
+<text x="1611.99" y="219" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#555" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">HTTPS</text>
+<text x="1409.48" y="432" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#555" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">live moves (WebSocket)</text>
+</svg>

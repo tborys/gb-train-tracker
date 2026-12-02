@@ -1,0 +1,15 @@
+[Unit]
+Description=Prune GB train tracker worker logs
+
+[Service]
+Type=oneshot
+User=gbtt
+Group=gbtt
+WorkingDirectory=/srv/gbtt/app
+Environment=GBTT_LOG_DIR=/srv/gbtt/app/logs
+ExecStart=/bin/sh scripts/worker-service.sh prune
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+ReadWritePaths=/srv/gbtt/app/logs
+PrivateTmp=yes

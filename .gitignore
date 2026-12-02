@@ -1,0 +1,39 @@
+# Secrets: never commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local data, recordings and logs
+data/
+recordings/
+logs/
+*.sqlite
+*.sqlite-*
+*.db
+
+# Node / build
+node_modules/
+dist/
+.next/
+coverage/
+.DS_Store
+.vercel/
+*.tsbuildinfo
+apps/web/public/maplibre-gl-worker.mjs
+
+# Claude Code local settings
+.claude/settings.local.json
+# built map geometry is committed so deploys serve it (npm run geometry, npm run track-paths); the station file is not used by the web app
+apps/web/public/geo/stations.geojson
+
+# Playwright
+test-results/
+playwright-report/
+# local Supabase stack for the end to end suite
+supabase/.temp/
+supabase/.branches/
+
+# Local personal data denylist for npm run check:personal
+.personal-denylist
